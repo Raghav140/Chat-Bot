@@ -1,0 +1,5 @@
+# Root requirements for running the AI/ML Chatbot backend.
+# Delegates to the backend requirements file.
+
+-r backend/requirements.txt
+
